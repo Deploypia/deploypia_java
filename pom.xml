@@ -8,6 +8,9 @@
   <description>Deploypia Storage SDK for Java. No dependencies.</description>
   <url>https://docs.deploypia.com</url>
   <licenses><license><name>MIT</name><url>https://opensource.org/licenses/MIT</url></license></licenses>
+  <developers>
+    <developer><name>Deploypia</name><organization>Deploypia</organization><organizationUrl>https://www.deploypia.com</organizationUrl></developer>
+  </developers>
   <scm><url>https://github.com/Deploypia/deploypia_java</url></scm>
   <properties>
     <maven.compiler.release>11</maven.compiler.release>
